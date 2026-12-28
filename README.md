@@ -42,7 +42,7 @@ Below are the required software programs and instructions for installing and usi
 
 9. Place all of the relevant CSV files into the `/data/baci` directory
 
-10. Run the Python script: `python3 app.py`
+10. Run the Python pipeline: `python3 -m py`
 
 11. Launch an HTTP server: `python3 -m http.server`
 

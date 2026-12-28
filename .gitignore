@@ -2,3 +2,4 @@
 data/baci/*.csv
 out/
 venv/
+__pycache__/
